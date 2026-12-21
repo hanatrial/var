@@ -561,7 +561,7 @@ function openPasswordCheck(cabang){
 function openThresholdSelect(cabang){
   const card = document.getElementById('exportSelectCard');
   const totalVarian = CABANG_ITEM_FOKUS[cabang].length;
-  const thresholdOptions = cabang === 'BORWITA CITRA PRIMA - PALOPO, PT' ? [5,6,7,10] : [5,6,7];
+  const thresholdOptions = [5,6,7,10];
   card.innerHTML = `
     <div class="detail-head">
       <div>
